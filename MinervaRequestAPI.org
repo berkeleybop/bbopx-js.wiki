@@ -1,0 +1,10 @@
+* API Overview
+
+| ent\op     | get | remove | add | generate |
+|------------+-----+--------+-----+----------|
+| individual |     |        |     |          |
+| edge       |     |        |     |          |
+| model      |     |        |     |          |
+| relations  |     |        |     |          |
+|            |     |        |     |          |
+
