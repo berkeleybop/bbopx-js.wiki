@@ -32,10 +32,10 @@ Items that are /italicized/ have been recently added.
 | add               |         | /m & CLS_EXP/   | m & s,o,r       |
 | +create+          |         | +m & cls+       |                 |
 | remove            |         | m & i           | m & s,o,r       |
-| add-annotation    | m & KV  | m & i & KV      | m & s,o,r & KV  |
-| remove-annotation | m & KV  | m & i & KV      | m & s,o,r & KV  |
 | add-type          |         | m & i & CLS_EXP |                 |
 | remove-type       |         | m & i & CLS_EXP |                 |
+| add-annotation    | m & KV  | m & i & KV      | m & s,o,r & KV  |
+| remove-annotation | m & KV  | m & i & KV      | m & s,o,r & KV  |
 
 ** Peripheral operations (may clean these names a bit at some point)
 
