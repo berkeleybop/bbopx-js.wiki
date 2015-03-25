@@ -35,19 +35,23 @@ Items that are +struck out+ have been deprecated.
 
 ** Peripheral operations (may clean these names a bit at some point)
 
-| op/ent          | model           |
-|-----------------+-----------------|
-| all-model-ids   | ()              |
-| all-model-meta  | ()              |
-| generate        | (SPEC)&(SPEC)   |
-| generate-blank  | (SPEC?) [fn:gb] |
-| +get relations+ | ()              |
-| get-undo-redo   | (m)             |
-| undo            | (m)             |
-| redo            | (m)             |
-| export          | (m)&(SPEC)      |
-| export-legacy   | (m)&(SPEC)      |
-| import          | (SPEC)          |
-| store           | (m)             |
+| op/ent          | model                |
+|-----------------+----------------------|
+| all-model-ids   | ()                   |
+| all-model-meta  | ()                   |
+| generate        | (SPEC)&(SPEC) [fn:g] |
+| generate-blank  | (SPEC?) [fn:gb]      |
+| +get relations+ | ()                   |
+| get-undo-redo   | (m)                  |
+| undo            | (m)                  |
+| redo            | (m)                  |
+| export          | (m)&(SPEC)           |
+| export-legacy   | (m)&(SPEC)           |
+| import          | (SPEC)               |
+| store           | (m)                  |
 
+* Footnotes
+
+[fn:g] "db":id & "subject":cls_id
 [fn:gb] "db":id, "taxonId":id
+
