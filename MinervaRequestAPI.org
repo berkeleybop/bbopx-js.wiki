@@ -15,7 +15,7 @@ Items that are /italicized/ have been recently added.
 |-------------------------+-------------------------------------|
 | model id                | m                                   |
 | instance id             | i                                   |
-| class id                | cls                                 |
+| +class id+              | +cls+                               |
 | subject instance id     | s                                   |
 | object instance id      | o                                   |
 | relation id             | r                                   |
