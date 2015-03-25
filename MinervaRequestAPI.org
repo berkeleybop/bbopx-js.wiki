@@ -24,7 +24,7 @@ calls used against Minerva's wire protocol.
 |-------------------+---------------+-------------------+-------------------|
 | get               | (m)           |                   |                   |
 | add               |               | (m)&(CLS_EXP)     | (m)&(s,o,r)       |
-| +create+          |               | (m)&(cls)         |                   |
+| +create+          |               | +(m)&(cls)+       |                   |
 | generate          | (SPEC)&(SPEC) |                   |                   |
 | generate-blank    | (SPEC?)       |                   |                   |
 | remove            |               | (m)&(i)           | (m)&(s,o,r)       |
