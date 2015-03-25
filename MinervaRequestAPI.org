@@ -5,26 +5,26 @@ calls used against Minerva's wire protocol.
 
 ** Key
 
-| thing                   | abbr                       |
-|-------------------------+----------------------------|
-| model id                | m                          |
-| instance id             | i                          |
-| class id                | cls                        |
-| subject instance id     | s                          |
-| object instance id      | o                          |
-| relation id             | r                          |
-| key                     | k                          |
-| value                   | v                          |
-| "specify" (special)     | SPEC (special argument)    |
-| nested class expression | CLS_EXP (class id or JSON) |
+| thing                   | abbr                                |
+|-------------------------+-------------------------------------|
+| model id                | m                                   |
+| instance id             | i                                   |
+| class id                | cls                                 |
+| subject instance id     | s                                   |
+| object instance id      | o                                   |
+| relation id             | r                                   |
+| key                     | k                                   |
+| value                   | v                                   |
+| "specify" (special)     | SPEC (special argument)             |
+| nested class expression | CLS_EXP (JSON, class id in manager) |
 
 ** Core operations (likely stable)
 
 | op/ent            | model         | individual        | edge              |
 |-------------------+---------------+-------------------+-------------------|
 | get               | (m)           |                   |                   |
-| add               |               |                   | (m)&(s,o,r)       |
-| create            |               | (m)&(CLS_EXP)     |                   |
+| add               |               | (m)&(CLS_EXP)     | (m)&(s,o,r)       |
+| +create+          |               | (m)&(cls)         |                   |
 | generate          | (SPEC)&(SPEC) |                   |                   |
 | generate-blank    | (SPEC?)       |                   |                   |
 | remove            |               | (m)&(i)           | (m)&(s,o,r)       |
