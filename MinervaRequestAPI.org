@@ -1,3 +1,4 @@
+#+OPTIONS: f:t toc:t
 #+STARTUP: fnadjust
 
 * API Overview
