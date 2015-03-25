@@ -20,29 +20,29 @@ calls used against Minerva's wire protocol.
 
 ** Core operations (likely stable)
 
-| op/ent            | model         | individual        | edge              |
-|-------------------+---------------+-------------------+-------------------|
-| get               | (m)           |                   |                   |
-| add               |               | (m)&(CLS_EXP)     | (m)&(s,o,r)       |
-| +create+          |               | +(m)&(cls)+       |                   |
-| generate          | (SPEC)&(SPEC) |                   |                   |
-| generate-blank    | (SPEC?)       |                   |                   |
-| remove            |               | (m)&(i)           | (m)&(s,o,r)       |
-| add-annotation    | (m)&(k,v)     | (m)&(i)&(k,v)     | (m)&(s,o,r)&(k,v) |
-| remove-annotation | (m)&(k,v)     | (m)&(i)&(k,v)     | (m)&(s,o,r)&(k,v) |
-| add-type          |               | (m)&(i)&(CLS_EXP) |                   |
-| remove-type       |               | (m)&(i)&(CLS_EXP) |                   |
+| op/ent            | model     | individual        | edge              |
+|-------------------+-----------+-------------------+-------------------|
+| get               | (m)       |                   |                   |
+| add               |           | (m)&(CLS_EXP)     | (m)&(s,o,r)       |
+| +create+          |           | +(m)&(cls)+       |                   |
+| remove            |           | (m)&(i)           | (m)&(s,o,r)       |
+| add-annotation    | (m)&(k,v) | (m)&(i)&(k,v)     | (m)&(s,o,r)&(k,v) |
+| remove-annotation | (m)&(k,v) | (m)&(i)&(k,v)     | (m)&(s,o,r)&(k,v) |
+| add-type          |           | (m)&(i)&(CLS_EXP) |                   |
+| remove-type       |           | (m)&(i)&(CLS_EXP) |                   |
 
 ** Peripheral operations (may clean these names a bit at some point)
 
-| op/ent         | model      | relations* |
-|----------------+------------+------------|
-| all-model-ids  | ()         |            |
-| all-model-meta | ()         |            |
-| get-undo-redo  | (m)        |            |
-| undo           | (m)        |            |
-| redo           | (m)        |            |
-| export         | (m)&(SPEC) |            |
-| export-legacy  | (m)&(SPEC) |            |
-| import         | (SPEC)     |            |
-| store          | (m)        |            |
+| op/ent         | model         | relations* |
+|----------------+---------------+------------|
+| all-model-ids  | ()            |            |
+| all-model-meta | ()            |            |
+| generate       | (SPEC)&(SPEC) |            |
+| generate-blank | (SPEC?)       |            |
+| get-undo-redo  | (m)           |            |
+| undo           | (m)           |            |
+| redo           | (m)           |            |
+| export         | (m)&(SPEC)    |            |
+| export-legacy  | (m)&(SPEC)    |            |
+| import         | (SPEC)        |            |
+| store          | (m)           |            |
