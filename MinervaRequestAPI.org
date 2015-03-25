@@ -31,7 +31,7 @@ Items that are /italicized/ have been recently added.
 |-------------------+---------+-----------------+-----------------|
 | get               | m       |                 |                 |
 | add               |         | /m & CLS_EXP/   | m & s,o,r       |
-| +create+          |         | + m & cls+      |                 |
+| +create+          |         | +m & cls+       |                 |
 | remove            |         | m & i           | m & s,o,r       |
 | add-annotation    | m & k,v | m & i & k,v     | m & s,o,r & k,v |
 | remove-annotation | m & k,v | m & i & k,v     | m & s,o,r & k,v |
