@@ -7,6 +7,8 @@ calls used against Minerva's wire protocol.
 
 Items that are +struck out+ have been deprecated.
 
+Items that are /italicized/ have been recently added.
+
 ** Key
 
 | thing                   | abbr                                |
@@ -27,7 +29,7 @@ Items that are +struck out+ have been deprecated.
 | op/ent            | model     | individual        | edge              |
 |-------------------+-----------+-------------------+-------------------|
 | get               | (m)       |                   |                   |
-| add               |           | (m)&(CLS_EXP)     | (m)&(s,o,r)       |
+| add               |           | /(m)&(CLS_EXP)/   | (m)&(s,o,r)       |
 | +create+          |           | +(m)&(cls)+       |                   |
 | remove            |           | (m)&(i)           | (m)&(s,o,r)       |
 | add-annotation    | (m)&(k,v) | (m)&(i)&(k,v)     | (m)&(s,o,r)&(k,v) |
