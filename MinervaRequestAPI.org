@@ -9,7 +9,7 @@ calls used against Minerva's wire protocol.
 |-------------------+---------------+-------------------+-------------------|
 | get               | (m)           |                   |                   |
 | remove            |               | (m)&(i)           | (m)&(s,o,r)       |
-| add               |               | ???               | (m)&(s,o,r)       |
+| add               |               | see [create]      | (m)&(s,o,r)       |
 | generate          | (SPEC)&(SPEC) |                   |                   |
 | generate-blank    | (SPEC?)       |                   |                   |
 | create            |               | (m)&(cls)         |                   |
