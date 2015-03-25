@@ -27,33 +27,33 @@ Items that are /italicized/ have been recently added.
 
 ** Core operations (likely stable)
 
-| op/ent            | model     | individual        | edge              |
-|-------------------+-----------+-------------------+-------------------|
-| get               | (m)       |                   |                   |
-| add               |           | /(m)&(CLS_EXP)/   | (m)&(s,o,r)       |
-| +create+          |           | +(m)&(cls)+       |                   |
-| remove            |           | (m)&(i)           | (m)&(s,o,r)       |
-| add-annotation    | (m)&(k,v) | (m)&(i)&(k,v)     | (m)&(s,o,r)&(k,v) |
-| remove-annotation | (m)&(k,v) | (m)&(i)&(k,v)     | (m)&(s,o,r)&(k,v) |
-| add-type          |           | (m)&(i)&(CLS_EXP) |                   |
-| remove-type       |           | (m)&(i)&(CLS_EXP) |                   |
+| op/ent            | model   | individual      | edge            |
+|-------------------+---------+-----------------+-----------------|
+| get               | m       |                 |                 |
+| add               |         | /m & CLS_EXP/   | m & s,o,r       |
+| +create+          |         | + m & cls+      |                 |
+| remove            |         | m & i           | m & s,o,r       |
+| add-annotation    | m & k,v | m & i & k,v     | m & s,o,r & k,v |
+| remove-annotation | m & k,v | m & i & k,v     | m & s,o,r & k,v |
+| add-type          |         | m & i & CLS_EXP |                 |
+| remove-type       |         | m & i & CLS_EXP |                 |
 
 ** Peripheral operations (may clean these names a bit at some point)
 
-| op/ent          | model                |
-|-----------------+----------------------|
-| all-model-ids   | ()                   |
-| all-model-meta  | ()                   |
-| generate        | (SPEC)&(SPEC) [fn:1] |
-| generate-blank  | (SPEC?) [fn:2]       |
-| +get relations+ | ()                   |
-| get-undo-redo   | (m)                  |
-| undo            | (m)                  |
-| redo            | (m)                  |
-| export          | (m)                  |
-| export-legacy   | (m)&(SPEC) [fn:3]    |
-| import          | (SPEC) [fn:4]        |
-| store           | (m)                  |
+| op/ent          | model              |
+|-----------------+--------------------|
+| all-model-ids   | ()                 |
+| all-model-meta  | ()                 |
+| generate        | SPEC & SPEC [fn:1] |
+| generate-blank  | SPEC? [fn:2]       |
+| +get relations+ | ()                 |
+| get-undo-redo   | m                  |
+| undo            | m                  |
+| redo            | m                  |
+| export          | m                  |
+| export-legacy   | m & SPEC [fn:3]    |
+| import          | SPEC [fn:4]        |
+| store           | m                  |
 
 * Footnotes
 
@@ -61,6 +61,6 @@ Items that are /italicized/ have been recently added.
 
 [fn:2] "db":id, "taxonId":id
 
-[fn:3] "format":"gaf"|"gpad")
+[fn:3] "format":"gaf"|"gpad"
 
 [fn:4] "importModel":string
