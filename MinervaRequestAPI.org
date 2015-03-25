@@ -12,18 +12,17 @@ Items that are /italicized/ have been recently added.
 
 ** Key
 
-| thing                   | abbr                                |
-|-------------------------+-------------------------------------|
-| model id                | m                                   |
-| instance id             | i                                   |
-| +class id+              | +cls+                               |
-| subject instance id     | s                                   |
-| object instance id      | o                                   |
-| relation id             | r                                   |
-| arbitrary key           | k                                   |
-| arbitrary value         | v                                   |
-| "specify" (special)     | SPEC (special argument)             |
-| nested class expression | CLS_EXP (JSON, class id in manager) |
+| thing                             | abbr                                   |
+|-----------------------------------+----------------------------------------|
+| model id                          | m                                      |
+| instance id                       | i                                      |
+| +class id+                        | +cls+                                  |
+| subject instance id               | s                                      |
+| object instance id                | o                                      |
+| relation id                       | r                                      |
+| arbitrary key/value pair (values) | KV                                     |
+| nested class expression           | CLS_EXP (JSON, or class id in manager) |
+| "specify" (special)               | SPEC (special argument)                |
 
 ** Core operations (likely stable)
 
@@ -33,8 +32,8 @@ Items that are /italicized/ have been recently added.
 | add               |         | /m & CLS_EXP/   | m & s,o,r       |
 | +create+          |         | +m & cls+       |                 |
 | remove            |         | m & i           | m & s,o,r       |
-| add-annotation    | m & k,v | m & i & k,v     | m & s,o,r & k,v |
-| remove-annotation | m & k,v | m & i & k,v     | m & s,o,r & k,v |
+| add-annotation    | m & KV  | m & i & KV      | m & s,o,r & KV  |
+| remove-annotation | m & KV  | m & i & KV      | m & s,o,r & KV  |
 | add-type          |         | m & i & CLS_EXP |                 |
 | remove-type       |         | m & i & CLS_EXP |                 |
 
