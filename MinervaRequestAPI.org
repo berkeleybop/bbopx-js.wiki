@@ -1,10 +1,19 @@
 * API Overview
 
-| ent\op     | get | remove | add | generate |
-|------------+-----+--------+-----+----------|
-| individual |     |        |     |          |
-| edge       |     |        |     |          |
-| model      |     |        |     |          |
-| relations  |     |        |     |          |
-|            |     |        |     |          |
+Current standing from bbopx.minerva.manager describing the request
+calls used against Minerva's wire protocol.
 
+** Core operations (likely stable)
+
+| ent\op     | get | remove  | add         | remove      | generate      | generate-blank | create    | add-type          | remove-type       | add-annotation    | remove-annotation |
+|------------+-----+---------+-------------+-------------+---------------+----------------+-----------+-------------------+-------------------+-------------------+-------------------|
+| individual |     | (m)&(i) |             |             |               |                | (m)&(cls) | (m)&(i)&(CLS_EXP) | (m)&(i)&(CLS_EXP) | (m)&(i)&(k,v)     | (m)&(i)&(k,v)     |
+| edge       |     |         | (m)&(s,o,r) | (m)&(s,o,r) |               |                |           |                   |                   | (m)&(s,o,r)&(k,v) | (m)&(s,o,r)&(k,v) |
+| model      | (m) |         |             |             | (SPEC)&(SPEC) | (SPEC?)        |           |                   |                   | (m)&(k,v)         | (m)&(k,v)         |
+| relations* |     |         |             |             |               |                |           |                   |                   |                   |                   |
+
+** Peripheral operations (may clean these names a bit at some point)
+
+| ent\op     | all-model-ids | all-model-meta | get-undo-redo | undo | redo | export     | export-legacy | import | store |
+|------------+---------------+----------------+---------------+------+------+------------+---------------+--------+-------|
+| model      | ()            | ()             | ()            | (m)  | (m)  | (m)&(SPEC) | (m)&(SPEC)    | (SPEC) | (m)   |
