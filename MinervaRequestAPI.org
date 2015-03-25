@@ -8,15 +8,15 @@ calls used against Minerva's wire protocol.
 | op/ent            | model         | individual        | edge              |
 |-------------------+---------------+-------------------+-------------------|
 | get               | (m)           |                   |                   |
-| remove            |               | (m)&(i)           | (m)&(s,o,r)       |
-| add               |               | see [create]      | (m)&(s,o,r)       |
+| add               |               |                   | (m)&(s,o,r)       |
+| create            |               | (m)&(cls)         |                   |
 | generate          | (SPEC)&(SPEC) |                   |                   |
 | generate-blank    | (SPEC?)       |                   |                   |
-| create            |               | (m)&(cls)         |                   |
-| add-type          |               | (m)&(i)&(CLS_EXP) |                   |
-| remove-type       |               | (m)&(i)&(CLS_EXP) |                   |
+| remove            |               | (m)&(i)           | (m)&(s,o,r)       |
 | add-annotation    | (m)&(k,v)     | (m)&(i)&(k,v)     | (m)&(s,o,r)&(k,v) |
 | remove-annotation | (m)&(k,v)     | (m)&(i)&(k,v)     | (m)&(s,o,r)&(k,v) |
+| add-type          |               | (m)&(i)&(CLS_EXP) |                   |
+| remove-type       |               | (m)&(i)&(CLS_EXP) |                   |
 
 ** Peripheral operations (may clean these names a bit at some point)
 
