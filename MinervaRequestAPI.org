@@ -3,6 +3,8 @@
 Current standing from bbopx.minerva.manager describing the request
 calls used against Minerva's wire protocol.
 
+Items that are +struck out+ have been deprecated.
+
 ** Key
 
 | thing                   | abbr                                |
@@ -33,16 +35,17 @@ calls used against Minerva's wire protocol.
 
 ** Peripheral operations (may clean these names a bit at some point)
 
-| op/ent         | model         | relations* |
-|----------------+---------------+------------|
-| all-model-ids  | ()            |            |
-| all-model-meta | ()            |            |
-| generate       | (SPEC)&(SPEC) |            |
-| generate-blank | (SPEC?)       |            |
-| get-undo-redo  | (m)           |            |
-| undo           | (m)           |            |
-| redo           | (m)           |            |
-| export         | (m)&(SPEC)    |            |
-| export-legacy  | (m)&(SPEC)    |            |
-| import         | (SPEC)        |            |
-| store          | (m)           |            |
+| op/ent          | model         |
+|-----------------+---------------|
+| all-model-ids   | ()            |
+| all-model-meta  | ()            |
+| generate        | (SPEC)&(SPEC) |
+| generate-blank  | (SPEC?)       |
+| +get relations+ | ()            |
+| get-undo-redo   | (m)           |
+| undo            | (m)           |
+| redo            | (m)           |
+| export          | (m)&(SPEC)    |
+| export-legacy   | (m)&(SPEC)    |
+| import          | (SPEC)        |
+| store           | (m)           |
