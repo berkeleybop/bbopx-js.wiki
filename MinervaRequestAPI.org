@@ -20,8 +20,8 @@ Items that are /italicized/ have been recently added.
 | subject instance id     | s                                   |
 | object instance id      | o                                   |
 | relation id             | r                                   |
-| key                     | k                                   |
-| value                   | v                                   |
+| arbitrary key           | k                                   |
+| arbitrary value         | v                                   |
 | "specify" (special)     | SPEC (special argument)             |
 | nested class expression | CLS_EXP (JSON, class id in manager) |
 
