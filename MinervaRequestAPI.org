@@ -28,7 +28,6 @@ Items that are /italicized/ have been recently added.
 
 | op/ent            | model   | individual      | edge            |
 |-------------------+---------+-----------------+-----------------|
-| get               | m       |                 |                 |
 | +create+          |         | +m & cls+       |                 |
 | add               |         | /m & CLS_EXP/   | m & s,o,r       |
 | remove            |         | m & i           | m & s,o,r       |
@@ -41,6 +40,7 @@ Items that are /italicized/ have been recently added.
 
 | op/ent          | model              |
 |-----------------+--------------------|
+| get             | m                  |
 | all-model-ids   | ()                 |
 | all-model-meta  | ()                 |
 | generate        | SPEC & SPEC [fn:1] |
