@@ -5,15 +5,29 @@ calls used against Minerva's wire protocol.
 
 ** Core operations (likely stable)
 
-| ent\op     | get | remove  | add         | remove      | generate      | generate-blank | create    | add-type          | remove-type       | add-annotation    | remove-annotation |
-|------------+-----+---------+-------------+-------------+---------------+----------------+-----------+-------------------+-------------------+-------------------+-------------------|
-| individual |     | (m)&(i) |             |             |               |                | (m)&(cls) | (m)&(i)&(CLS_EXP) | (m)&(i)&(CLS_EXP) | (m)&(i)&(k,v)     | (m)&(i)&(k,v)     |
-| edge       |     |         | (m)&(s,o,r) | (m)&(s,o,r) |               |                |           |                   |                   | (m)&(s,o,r)&(k,v) | (m)&(s,o,r)&(k,v) |
-| model      | (m) |         |             |             | (SPEC)&(SPEC) | (SPEC?)        |           |                   |                   | (m)&(k,v)         | (m)&(k,v)         |
-| relations* |     |         |             |             |               |                |           |                   |                   |                   |                   |
+| op/ent            | model         | individual        | edge              |
+|-------------------+---------------+-------------------+-------------------|
+| get               | (m)           |                   |                   |
+| remove            |               | (m)&(i)           | (m)&(s,o,r)       |
+| add               |               | ???               | (m)&(s,o,r)       |
+| generate          | (SPEC)&(SPEC) |                   |                   |
+| generate-blank    | (SPEC?)       |                   |                   |
+| create            |               | (m)&(cls)         |                   |
+| add-type          |               | (m)&(i)&(CLS_EXP) |                   |
+| remove-type       |               | (m)&(i)&(CLS_EXP) |                   |
+| add-annotation    | (m)&(k,v)     | (m)&(i)&(k,v)     | (m)&(s,o,r)&(k,v) |
+| remove-annotation | (m)&(k,v)     | (m)&(i)&(k,v)     | (m)&(s,o,r)&(k,v) |
 
 ** Peripheral operations (may clean these names a bit at some point)
 
-| ent\op     | all-model-ids | all-model-meta | get-undo-redo | undo | redo | export     | export-legacy | import | store |
-|------------+---------------+----------------+---------------+------+------+------------+---------------+--------+-------|
-| model      | ()            | ()             | ()            | (m)  | (m)  | (m)&(SPEC) | (m)&(SPEC)    | (SPEC) | (m)   |
+| op/ent         | model      | relations* |
+|----------------+------------+------------|
+| all-model-ids  | ()         |            |
+| all-model-meta | ()         |            |
+| get-undo-redo  | (m)        |            |
+| undo           | (m)        |            |
+| redo           | (m)        |            |
+| export         | (m)&(SPEC) |            |
+| export-legacy  | (m)&(SPEC) |            |
+| import         | (SPEC)     |            |
+| store          | (m)        |            |
