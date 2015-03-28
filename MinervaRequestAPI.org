@@ -16,7 +16,6 @@ Items that are /italicized/ have been recently added.
 |-----------------------------------+----------------------------------------|
 | model id                          | m                                      |
 | instance id                       | i                                      |
-| +class id+                        | +cls+                                  |
 | subject instance id               | s                                      |
 | object instance id                | o                                      |
 | relation id                       | r                                      |
@@ -28,7 +27,6 @@ Items that are /italicized/ have been recently added.
 
 | op/ent            | model   | individual      | edge            |
 |-------------------+---------+-----------------+-----------------|
-| +create+          |         | +m & cls+       |                 |
 | add               |         | /m & CLS_EXP/   | m & s,o,r       |
 | remove            |         | m & i           | m & s,o,r       |
 | add-type          |         | m & i & CLS_EXP |                 |
