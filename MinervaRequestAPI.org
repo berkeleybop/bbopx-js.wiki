@@ -27,7 +27,7 @@ Items that are /italicized/ have been recently added.
 
 | op/ent            | model   | individual      | edge            |
 |-------------------+---------+-----------------+-----------------|
-| add               |         | /m & CLS_EXP/   | m & s,o,r       |
+| add               |         | m & CLS_EXP     | m & s,o,r       |
 | remove            |         | m & i           | m & s,o,r       |
 | add-type          |         | m & i & CLS_EXP |                 |
 | remove-type       |         | m & i & CLS_EXP |                 |
