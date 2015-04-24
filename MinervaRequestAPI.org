@@ -26,27 +26,27 @@ Items that are /italicized/ have been recently added.
 
 ** Core operations (likely stable)
 
-| op/ent            | meta | model  | individual      | edge           |
-|-------------------+------+--------+-----------------+----------------|
-| get               | ()   | m      |                 |                |
-| add               |      | ()     | m & CLS_EXP     | m & s,o,r      |
-| remove            |      | m      | m & i           | m & s,o,r      |
-| add-type          |      |        | m & i & CLS_EXP |                |
-| remove-type       |      |        | m & i & CLS_EXP |                |
-| add-annotation    |      | m & KV | m & i & KV      | m & s,o,r & KV |
-| remove-annotation |      | m & KV | m & i & KV      | m & s,o,r & KV |
+| op/ent            | meta | model       | individual      | edge           |
+|-------------------+------+-------------+-----------------+----------------|
+| get               | ()   | m           |                 |                |
+| add               |      | () +& SPEC+ | m & CLS_EXP     | m & s,o,r      |
+| remove            |      | m           | m & i           | m & s,o,r      |
+| add-type          |      |             | m & i & CLS_EXP |                |
+| remove-type       |      |             | m & i & CLS_EXP |                |
+| add-annotation    |      | m & KV      | m & i & KV      | m & s,o,r & KV |
+| remove-annotation |      | m & KV      | m & i & KV      | m & s,o,r & KV |
 
 ** Peripheral operations
 
-| op/ent           | model              | meta |
-|------------------+--------------------+------|
-| get-undo-redo    | m                  |      |
-| undo             | m                  |      |
-| redo             | m                  |      |
-| export           | m                  |      |
-| export-legacy    | m & SPEC [fn:3]    |      |
-| import           | SPEC [fn:4]        |      |
-| store            | m                  |      |
+| op/ent        | model           |
+|---------------+-----------------|
+| get-undo-redo | m               |
+| undo          | m               |
+| redo          | m               |
+| export        | m               |
+| export-legacy | m & SPEC [fn:3] |
+| import        | SPEC [fn:4]     |
+| store         | m               |
 
 * Footnotes
 
