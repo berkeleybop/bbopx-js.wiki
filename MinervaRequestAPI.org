@@ -12,48 +12,46 @@ Items that are /italicized/ have been recently added.
 
 ** Key
 
-| thing                                  | abbr                                   |
-|----------------------------------------+----------------------------------------|
-| model id                               | m                                      |
-| instance id                            | i                                      |
-| subject instance id                    | s                                      |
-| object instance id                     | o                                      |
-| relation id                            | r                                      |
-| arbitrary key/value pair (values)      | KV                                     |
-| nested class expression                | CLS_EXP (JSON, or class id in manager) |
-| "specify" (special)                    | SPEC (special argument)                |
-| +not yet implemented at request level+ | +*+                                    |
+| thing                                | abbr                                   |
+|--------------------------------------+----------------------------------------|
+| model id                             | m                                      |
+| instance id                          | i                                      |
+| subject instance id                  | s                                      |
+| object instance id                   | o                                      |
+| relation id                          | r                                      |
+| arbitrary key/value pair (values)    | KV                                     |
+| nested class expression              | CLS_EXP (JSON, or class id in manager) |
+| "specify" (special)                  | SPEC (special argument)                |
+| not yet implemented at request level | *                                      |
 
 ** Core operations (likely stable)
 
-| op/ent            | meta | model       | individual      | edge           |
-|-------------------+------+-------------+-----------------+----------------|
-| get               | ()   | m           |                 |                |
-| add               |      | () +& SPEC+ | m & CLS_EXP     | m & s,o,r      |
-| remove            |      | m           | m & i           | m & s,o,r      |
-| add-type          |      |             | m & i & CLS_EXP |                |
-| remove-type       |      |             | m & i & CLS_EXP |                |
-| add-annotation    |      | m & KV      | m & i & KV      | m & s,o,r & KV |
-| remove-annotation |      | m & KV      | m & i & KV      | m & s,o,r & KV |
+| op/ent            | meta | model              | individual      | edge           |
+|-------------------+------+--------------------+-----------------+----------------|
+| get               | ()   | m                  |                 |                |
+| add               |      | () +& SPEC [fn:1]+ | m & CLS_EXP     | m & s,o,r      |
+| remove            |      | m*                 | m & i           | m & s,o,r      |
+| add-type          |      |                    | m & i & CLS_EXP |                |
+| remove-type       |      |                    | m & i & CLS_EXP |                |
+| add-annotation    |      | m & KV             | m & i & KV      | m & s,o,r & KV |
+| remove-annotation |      | m & KV             | m & i & KV      | m & s,o,r & KV |
 
 ** Peripheral operations
 
-| op/ent        | model           |
-|---------------+-----------------|
-| get-undo-redo | m               |
-| undo          | m               |
-| redo          | m               |
-| export        | m               |
-| export-legacy | m & SPEC [fn:3] |
-| import        | SPEC [fn:4]     |
-| store         | m               |
+| op/ent        | model             |
+|---------------+-------------------|
+| get-undo-redo | m                 |
+| undo          | m                 |
+| redo          | m                 |
+| export        | m*                |
+| export-legacy | m* & SPEC [fn:2]* |
+| import        | SPEC [fn:3]*      |
+| store         | m                 |
 
 * Footnotes
 
-[fn:1] "db":id & "subject":cls_id
+[fn:1] "taxon-id":id & "class-id":cls_id
 
-[fn:2] "db":id, "taxonId":id
+[fn:2] "format":"gaf"|"gpad"
 
-[fn:3] "format":"gaf"|"gpad"
-
-[fn:4] "importModel":string
+[fn:3] "import-model":string
