@@ -48,6 +48,32 @@ Items that are /italicized/ have been recently added.
 | import        | SPEC [fn:3]*      |
 | store         | m                 |
 
+* Response Expectations
+
+This is a discussion of the types of responses expected for the
+various queries. Specifically, the differences between "rebuild" and
+"merge".
+
+Edge operations are always complete, meaning that an edit to an edge
+will return both connected individuals as well.
+
+** merge
+
+   "merge" occurs when:
+
+   - there are changes to annotations
+   - an individual is added
+   - an edge is added
+   - ???
+
+** "rebuild"
+
+   "rebuild" occurs when:
+
+   - a new graph is instantiated
+   - any deletion (besides annotations)
+   - ???
+
 * Footnotes
 
 [fn:1] "taxon-id":id & "class-id":cls_id
