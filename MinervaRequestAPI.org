@@ -59,20 +59,29 @@ will return both connected individuals as well.
 
 ** merge
 
-   "merge" occurs when:
+   The idea behind the merge is that a "complete" (no dangling edges)
+   subgraph will be be received that can be used to "update" the
+   display rather than completely rebuilding it on every action.
+   
+   A "merge" **cannot** occur when:
 
-   - there are changes to annotations
+   - there has been a deletion of an individual
+   - there has been a deletion of an edge with evidence (as the evidence is an individual and will be deleted in the delete cascade)
+
+   A "merge" can occur when:
+
+   - model, individual, or edge annotations are added or deleted
    - an individual is added
    - an edge is added
-   - ???
+   - an edge without evidence is deleted
 
 ** "rebuild"
 
    "rebuild" occurs when:
 
    - a new graph is instantiated
-   - any deletion (besides annotations)
-   - ???
+   - any deletion (beside an edge without evidence)
+   - pretty much any other time
 
 * Footnotes
 
