@@ -85,7 +85,7 @@ edges are possible, and that all model metadata is always returned.
    "rebuild" occurs when:
 
    - a new graph is instantiated
-   - any deletion (beside an edge without evidence)
+   - any deletion on a top-level entity (beside an edge without evidence)
    - pretty much any other time
 
 * Footnotes
