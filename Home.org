@@ -1,3 +1,3 @@
 Welcome to the bbopx-js wiki!
 
-You're likely looking for the [[https://github.com/berkeleybop/bbopx-js/wiki/MinervaRequestAPI][Minerva request API]].
+You're likely looking for the [[https://github.com/berkeleybop/bbopx-minerva-manager/wiki/MinervaRequestAPI][Minerva request API]].
